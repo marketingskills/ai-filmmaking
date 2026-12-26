@@ -1,0 +1,28 @@
+{
+  "title": "First Light",
+  "fps": 24, "size": [768,432], "handles": 6,
+  "continuity": "One vintage instrument. Ivory ticks, red needle, petrol enamel. Sweep clockwise across the cut. Protect dial artwork in both shots.",
+  "shots": [
+    {
+      "id": "D010", "frames": 19, "camera": "Macro", "route": "hybrid",
+      "beat": "A red line stirs. Withhold the identity of the object.",
+      "action": "Begin on the left arc at rest. The red tip lifts clockwise past the first ivory marks. Stay close and cut as it rises.",
+      "entry": "Dial at zero. Soft amber reflection on the rim.",
+      "exit": "Needle moving clockwise. Cut before the tip leaves the shot.",
+      "sound": "Dry relay click before movement. Starter whirr carries across cut.",
+      "test": "Can the eye follow the tip? Are all ticks rigid?",
+      "fallback": "Render the entire shot in Blender. Drop the generated reflection.",
+      "ai": "Optional isolated reflection plate. Soft workshop window light slides up across dark glass and leaves frame. Camera stays still. Composite only in rim mask."
+    },
+    {
+      "id": "D020", "frames": 53, "camera": "Reveal", "route": "blender",
+      "beat": "A tachometer comes to life. The motor catches and settles.",
+      "action": "Reveal the whole dial on motion. Sweep past 4, decay towards idle with a tiny oscillation.",
+      "entry": "Same continuous clockwise stroke as D010.",
+      "exit": "Needle alive just below 1. Hold for the next scene.",
+      "sound": "Let the starter give way to a low uneven idle.",
+      "test": "Check angle through the cut, read the scale, feel it settle.",
+      "fallback": "Widen the reveal or hold it longer."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Filmmaking"
+  short_description: "Direct AI films from concept through Blender previz and edit"
+  default_prompt: "Use $ai-filmmaking to develop a film, test its cut in Blender and plan AI, rendered or captured shots through delivery."
